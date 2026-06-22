@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "\\\\psf\\Home\\Desktop\\Academy_top\\MyCinemaAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4D212AF1-1A41-05AF-6503-C6AED6D60BF8}|MyCinemaAPI\\MyCinemaAPI.csproj|\\\\psf\\home\\desktop\\academy_top\\mycinemaapi\\mycinemaapi\\models\\film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D212AF1-1A41-05AF-6503-C6AED6D60BF8}|MyCinemaAPI\\MyCinemaAPI.csproj|\\\\psf\\home\\desktop\\academy_top\\mycinemaapi\\mycinemaapi\\models\\favourite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D212AF1-1A41-05AF-6503-C6AED6D60BF8}|MyCinemaAPI\\MyCinemaAPI.csproj|\\\\psf\\home\\desktop\\academy_top\\mycinemaapi\\mycinemaapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D212AF1-1A41-05AF-6503-C6AED6D60BF8}|MyCinemaAPI\\MyCinemaAPI.csproj|\\\\psf\\home\\desktop\\academy_top\\mycinemaapi\\mycinemaapi\\mycinemaapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D212AF1-1A41-05AF-6503-C6AED6D60BF8}|MyCinemaAPI\\MyCinemaAPI.csproj|\\\\psf\\home\\desktop\\academy_top\\mycinemaapi\\mycinemaapi\\mycinemaapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D212AF1-1A41-05AF-6503-C6AED6D60BF8}|MyCinemaAPI\\MyCinemaAPI.csproj|\\\\psf\\home\\desktop\\academy_top\\mycinemaapi\\mycinemaapi\\controllers\\filmcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D212AF1-1A41-05AF-6503-C6AED6D60BF8}|MyCinemaAPI\\MyCinemaAPI.csproj|\\\\psf\\home\\desktop\\academy_top\\mycinemaapi\\mycinemaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D212AF1-1A41-05AF-6503-C6AED6D60BF8}|MyCinemaAPI\\MyCinemaAPI.csproj|\\\\psf\\home\\desktop\\academy_top\\mycinemaapi\\mycinemaapi\\data\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Favourite.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\MyCinemaAPI\\MyCinemaAPI\\Models\\Favourite.cs",
+              "RelativeDocumentMoniker": "MyCinemaAPI\\Models\\Favourite.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\MyCinemaAPI\\MyCinemaAPI\\Models\\Favourite.cs",
+              "RelativeToolTip": "MyCinemaAPI\\Models\\Favourite.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T16:01:29.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\MyCinemaAPI\\MyCinemaAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "MyCinemaAPI\\Models\\User.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\MyCinemaAPI\\MyCinemaAPI\\Models\\User.cs",
+              "RelativeToolTip": "MyCinemaAPI\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T16:00:12.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\MyCinemaAPI\\MyCinemaAPI\\Program.cs",
+              "RelativeDocumentMoniker": "MyCinemaAPI\\Program.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\MyCinemaAPI\\MyCinemaAPI\\Program.cs",
+              "RelativeToolTip": "MyCinemaAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T15:51:53.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FilmController.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\MyCinemaAPI\\MyCinemaAPI\\Controllers\\FilmController.cs",
+              "RelativeDocumentMoniker": "MyCinemaAPI\\Controllers\\FilmController.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\MyCinemaAPI\\MyCinemaAPI\\Controllers\\FilmController.cs",
+              "RelativeToolTip": "MyCinemaAPI\\Controllers\\FilmController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T15:05:11.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MyCinemaAPI.csproj",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\MyCinemaAPI\\MyCinemaAPI\\MyCinemaAPI.csproj",
+              "RelativeDocumentMoniker": "MyCinemaAPI\\MyCinemaAPI.csproj",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\MyCinemaAPI\\MyCinemaAPI\\MyCinemaAPI.csproj",
+              "RelativeToolTip": "MyCinemaAPI\\MyCinemaAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-17T14:56:46.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Film.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\MyCinemaAPI\\MyCinemaAPI\\Models\\Film.cs",
+              "RelativeDocumentMoniker": "MyCinemaAPI\\Models\\Film.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\MyCinemaAPI\\MyCinemaAPI\\Models\\Film.cs",
+              "RelativeToolTip": "MyCinemaAPI\\Models\\Film.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T14:57:09.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DataBase.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\MyCinemaAPI\\MyCinemaAPI\\Data\\DataBase.cs",
+              "RelativeDocumentMoniker": "MyCinemaAPI\\Data\\DataBase.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\MyCinemaAPI\\MyCinemaAPI\\Data\\DataBase.cs",
+              "RelativeToolTip": "MyCinemaAPI\\Data\\DataBase.cs",
+              "ViewState": "AgIAAGoAAACAm5mZmZkdwHMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:37:13.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MyCinemaAPI.http",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\MyCinemaAPI\\MyCinemaAPI\\MyCinemaAPI.http",
+              "RelativeDocumentMoniker": "MyCinemaAPI\\MyCinemaAPI.http",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\MyCinemaAPI\\MyCinemaAPI\\MyCinemaAPI.http",
+              "RelativeToolTip": "MyCinemaAPI\\MyCinemaAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-06-17T15:51:48.201Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 66,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

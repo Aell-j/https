@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "MyFilmApi.Controllers.FilmController",
+    "Method": "Create",
+    "RelativePath": "call_api/films/add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "newFilm",
+        "Type": "MyCinemaAPI.Models.Film",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyFilmApi.Controllers.FilmController",
+    "Method": "DeleteFilmById",
+    "RelativePath": "call_api/films/delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyFilmApi.Controllers.FilmController",
+    "Method": "GetAllFilms",
+    "RelativePath": "call_api/films/get",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyFilmApi.Controllers.FilmController",
+    "Method": "GetByID",
+    "RelativePath": "call_api/films/get/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyFilmApi.Controllers.FilmController",
+    "Method": "UpdateFilmById",
+    "RelativePath": "call_api/films/update/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "updatedFilm",
+        "Type": "MyCinemaAPI.Models.Film",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
