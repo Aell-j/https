@@ -5,7 +5,7 @@ namespace MyCinemaAPI.Data
 {
     public class DataBase
     {
-        private readonly string connectionString = "Host=localhost;Port=5432;Database=MyFilmDB;Username=postgres;Password=12345";
+        private readonly string connectionString = "Host=127.0.0.1;Port=5432;Database=myfilmdb;Username=aelina;Password=12345";
 
 
             // ПОЛУЧИТЬ ВСЕ ФИЛЬМЫ

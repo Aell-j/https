@@ -116,31 +116,24 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\aelina\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "/Users/aelina/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "\\\\psf\\Home\\Desktop\\Academy_top\\MyCinemaAPI\\MyCinemaAPI\\MyCinemaAPI.csproj",
+      "projectUniqueName": "/Users/aelina/RiderProjects/https/MyCinemaAPI/MyCinemaAPI.csproj",
       "projectName": "MyCinemaAPI",
-      "projectPath": "\\\\psf\\Home\\Desktop\\Academy_top\\MyCinemaAPI\\MyCinemaAPI\\MyCinemaAPI.csproj",
-      "packagesPath": "C:\\Users\\aelina\\.nuget\\packages\\",
-      "outputPath": "\\\\psf\\Home\\Desktop\\Academy_top\\MyCinemaAPI\\MyCinemaAPI\\obj\\",
+      "projectPath": "/Users/aelina/RiderProjects/https/MyCinemaAPI/MyCinemaAPI.csproj",
+      "packagesPath": "/Users/aelina/.nuget/packages/",
+      "outputPath": "/Users/aelina/RiderProjects/https/MyCinemaAPI/obj/",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\aelina\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        "/Users/aelina/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
       ],
       "sources": {
-        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -159,7 +152,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.100"
+      "SdkAnalysisLevel": "10.0.300"
     },
     "frameworks": {
       "net10.0": {
@@ -193,7 +186,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.301/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
